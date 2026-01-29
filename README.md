@@ -37,7 +37,7 @@ It provides scalable and secure REST APIs to manage health-related data with cle
 
 ---
 
-## ⚙️ Installation
+## ⚙️ Project Setup
 
 ### 1. Clone the Repository
 ```bash
@@ -45,7 +45,6 @@ git clone https://github.com/your-username/healthbuzz.git
 cd healthbuzz
 
 ### 2.Create Virtual Environment
-```bash
 python -m venv venv
 source venv/bin/activate     # Linux / macOS
 venv\Scripts\activate        # Windows
