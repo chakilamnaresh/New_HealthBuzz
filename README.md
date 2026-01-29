@@ -45,6 +45,7 @@ git clone https://github.com/your-username/healthbuzz.git
 cd healthbuzz
 
 ### 2.Create Virtual Environment
+```bash
 python -m venv venv
 source venv/bin/activate     # Linux / macOS
 venv\Scripts\activate        # Windows
