@@ -15,6 +15,6 @@ def verify_pwd(password:str, hashed:str) ->bool:
 def create_access_token(data:dict):
     to_encode = data.copy()
     expiry = datetime.now() + timedelta(minutes=ACCESS_TOKEN_EXPIRY_TIME)
-    to_encode.update("exp":expiry)
+    to_encode.update("exp".expiry)
     return jwt.encode(to_encode, JWT_SECRET_KEY, algorithm=JWT_ALGORITHM)    
 

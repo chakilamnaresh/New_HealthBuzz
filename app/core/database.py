@@ -13,7 +13,8 @@ def get_db():
     try:
         yield db
     except Exception as msg:
-        print(msg)
+        print(f"Database error: {msg}")
+        raise
     finally:
         db.close()
 
