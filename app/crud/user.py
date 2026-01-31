@@ -20,3 +20,5 @@ def authenticate_user(db:Session, email:str, password:str):
     if not verify_pwd(password,user.hashed_pwd):
         return None
     return user
+
+

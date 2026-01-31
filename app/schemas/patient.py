@@ -1,0 +1,17 @@
+from pydantic import BaseModel
+from datetime import date
+
+class PatientCreate(BaseModel):
+    dob:date
+    gender:str
+    address:str
+
+class PatientOut(BaseModel):
+    id:str
+    user_id:str
+    dob:date
+    gender:str
+    address:str
+
+    class Config:
+        orm_mode = True
