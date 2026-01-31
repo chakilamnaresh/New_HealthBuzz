@@ -7,7 +7,7 @@ class PatientCreate(BaseModel):
     gender:str
     address:str
 
-class PatientOut(BaseModel):
+class PatientResponse(BaseModel):
     id:str
     user_id:str
     dob:date
